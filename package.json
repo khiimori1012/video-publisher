@@ -1,0 +1,23 @@
+{
+  "name": "video-publisher",
+  "version": "0.1.0",
+  "description": "Zero-dependency local multi-platform video publisher (Douyin, Bilibili, Xiaohongshu, WeChat Channels, YouTube, X) with strict draft-only safety guard.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/khiimori1012/video-publisher.git" },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "video-pub": "./bin/video-pub.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "preview": "node bin/video-pub.mjs preview",
+    "demo": "node bin/video-pub.mjs demo",
+    "doctor": "node bin/video-pub.mjs doctor",
+    "install-skill": "node scripts/install-skill.mjs",
+    "check-skill": "node scripts/install-skill.mjs --check"
+  }
+}
